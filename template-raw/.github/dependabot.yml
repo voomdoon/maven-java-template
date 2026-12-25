@@ -10,3 +10,7 @@ updates:
     schedule:
       interval: "daily"
     rebase-strategy: "auto"
+    groups:
+      codeql-action:
+        patterns:
+          - "github/codeql-action*"
