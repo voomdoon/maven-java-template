@@ -5,13 +5,25 @@ updates:
     schedule:
       interval: "daily"
     rebase-strategy: "auto"
+    groups:
+      codeql-action:
+        patterns:
+          - "github/codeql-action*"
   - package-ecosystem: "github-actions"
     directory: "/template/.github/workflows"
     schedule:
       interval: "daily"
     rebase-strategy: "auto"
+    groups:
+      codeql-action:
+        patterns:
+          - "github/codeql-action*"
   - package-ecosystem: "github-actions"
     directory: "/template-raw/.github/workflows"
     schedule:
       interval: "daily"
     rebase-strategy: "auto"
+    groups:
+      codeql-action:
+        patterns:
+          - "github/codeql-action*"
