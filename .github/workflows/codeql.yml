@@ -42,7 +42,7 @@ jobs:
         id: detect
         shell: bash
         run: |
-          if git ls-files -- '**/*.java' | grep -q .; then
+          if [ -n "$(git ls-files -- '**/*.java')" ]; then
             echo "has_java=true" >> "$GITHUB_OUTPUT"
           else
             echo "has_java=false" >> "$GITHUB_OUTPUT"
